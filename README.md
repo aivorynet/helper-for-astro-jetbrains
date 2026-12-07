@@ -2,11 +2,11 @@
 
 # Helper for Astro
 
-Work on your Astro site in the IDE: content collections, front matter, images, and deploy setup. One-time purchase, no subscription. Also one-click integration install, quality checks, and live preview. No AI.
+Pay once, no subscription: deploy setup, image tools, and front matter forms for your Astro site. Also one-click integration install, quality checks, and live preview.
 
 ![Helper for Astro](docs/images/01-overview.png)
 
-Helper for Astro has no AI and no subscription. It works offline. The addon list falls back to a built-in list, and addon install needs Node.js and npm.
+Helper for Astro has no subscription. It works offline. The addon list falls back to a built-in list, and addon install needs Node.js and npm.
 
 This repository takes issues only. It holds no source code. The plugin is a paid plugin from [AIVory](https://aivory.net).
 
