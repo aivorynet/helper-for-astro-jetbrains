@@ -90,7 +90,7 @@ We are a young plugin. Bug reports and ideas are welcome.
 
 ## Documentation
 
-- [Tutorials](https://plugins.jetbrains.com/plugin/index?xmlId=net.aivory.helper.astro): open the Tutorials tab on the Marketplace page
+- [Tutorials](https://plugins.jetbrains.com/plugin/37128-helper-for-astro/tutorials) on the Marketplace
 
 ## Videos
 
